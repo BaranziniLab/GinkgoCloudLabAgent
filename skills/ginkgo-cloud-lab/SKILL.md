@@ -1,15 +1,10 @@
 ---
 name: ginkgo-cloud-lab
-description: Use GinkgoCloudLabAgent for Ginkgo cloud lab workflows. Applies when requests mention Ginkgo cloud lab protocols automation, or when a user needs guarded API/tool access, provenance review, or integration planning for this platform.
-license: Apache-2.0
-user-invocable: true
+description: "Moved: use laboratory-automation-planning instead. This skill no longer holds instructions."
 ---
 
-Use GinkgoCloudLabAgent as a BioRouter extension, not as an instruction to fabricate access. Start with `get_ginkgocloudlabagent_status`, then list targets with `list_ginkgocloudlabagent_api_targets` before calling APIs or planning commands.
+# ginkgo-cloud-lab has moved
 
-Rules:
-- Prefer read-only API methods and metadata discovery first.
-- Do not run mutation-capable HTTP methods unless the user explicitly approves the endpoint, method, payload, and side effects, then pass `allow_mutation=true`.
-- Do not run local commands unless the exact command, arguments, working directory, and side effects are approved, then pass `allow_execute=true`.
-- Preserve provenance fields such as identifiers, versions, URLs, accessions, collection ids, run ids, item ids, and timestamps.
-- Treat credentials and tokens as secrets. Never print them in logs or summaries.
+This skill was bundled with GinkgoCloudLabAgent. Its content now lives in `laboratory-automation-planning`. Install `laboratory-automation-planning` from BAAM in Biorouter and use it instead.
+
+GinkgoCloudLabAgent was retired on 2026-11-22 and no longer calls any service. Why: It was a generic wrapper for a cloud lab API address the person had to supply, and it was never checked against a real service. Use instead: Use the laboratory-automation-planning skill in BAAM.

@@ -1,0 +1,14 @@
+{
+  "kit_spec": 1,
+  "service": "ginkgo",
+  "service_title": "Ginkgo cloud lab",
+  "kind": "tombstone",
+  "notice": {
+    "status": "retired",
+    "date": "2026-11-22",
+    "reason": "It was a generic wrapper for a cloud lab API address the person had to supply, and it was never checked against a real service.",
+    "use_instead": "Use the laboratory-automation-planning skill in BAAM."
+  },
+  "id": "ginkgocloudlabagent",
+  "display_name": "GinkgoCloudLabAgent"
+}

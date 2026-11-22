@@ -1,40 +1,17 @@
 {
   "name": "ginkgocloudlabagent",
   "display_name": "GinkgoCloudLabAgent",
-  "description": "MCP adapter for Ginkgo-style cloud lab project, run, sample, and protocol metadata with guarded authenticated API calls.",
-  "version": "0.1.0",
+  "description": "Retired. This extension no longer calls any cloud lab and only reports that it is retired. Remove it.",
+  "version": "0.2.0",
   "entry_point": "ginkgocloudlabagent",
   "repository": "https://github.com/BaranziniLab/GinkgoCloudLabAgent",
   "license": "Apache-2.0",
-  "tools_count": 6,
-  "env_vars": [
-    {
-      "key": "GINKGO_API_BASE_URL",
-      "required": false,
-      "auto_propagate": true,
-      "description": "Optional Ginkgo/cloud-lab API base URL",
-      "secret": false
-    },
-    {
-      "key": "GINKGO_API_TOKEN",
-      "required": false,
-      "auto_propagate": false,
-      "description": "Optional API token",
-      "secret": true
-    },
-    {
-      "key": "GINKGO_LOG_LEVEL",
-      "required": false,
-      "auto_propagate": true,
-      "description": "Logging level",
-      "secret": false,
-      "default": "INFO"
-    }
-  ],
+  "tools_count": 1,
+  "env_vars": [],
   "skills": [
     {
       "name": "ginkgo-cloud-lab",
-      "description": "Use GinkgoCloudLabAgent for Ginkgo cloud lab workflows with provenance-first, guarded tool/API access."
+      "description": "Moved: use laboratory-automation-planning instead."
     }
   ]
 }
