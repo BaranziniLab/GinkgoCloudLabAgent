@@ -1,10 +1,12 @@
-# GinkgoCloudLabAgent
+# Ginkgo Cloud Lab
+
+A Biorouter extension for Ginkgo Bioworks cloud lab.
 
 Retired. This extension no longer calls any cloud lab and only reports that it is retired. Remove it.
 
 Current version: **0.2.0**
 
-> **Retired.** GinkgoCloudLabAgent was retired on 2026-11-22 and no longer calls any service. Why: It was a generic wrapper for a cloud lab API address the person had to supply, and it was never checked against a real service. Use instead: Use the laboratory-automation-planning skill in BAAM.
+> **Retired.** Ginkgo Cloud Lab was retired on 2026-11-22 and no longer calls any service. Why: It was a generic wrapper for a cloud lab API address the person had to supply, and it was never checked against a real service. Use instead: Use the laboratory-automation-planning skill in BAAM.
 
 This is the final release of a retired Biorouter extension. It replaces every
 earlier tool with one, `ginkgo_status`, which shows the notice above. It holds no
@@ -13,7 +15,7 @@ Biorouter once you no longer need the notice.
 
 ## Tools
 
-- `ginkgo_status`: shows why GinkgoCloudLabAgent was retired and what to use instead. It calls no service.
+- `ginkgo_status`: shows why Ginkgo Cloud Lab was retired and what to use instead. It calls no service.
 
 ## Bundled skills
 
